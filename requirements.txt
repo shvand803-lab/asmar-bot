@@ -1,0 +1,4 @@
+telethon>=1.36.0
+google-genai>=1.0.0
+python-dotenv>=1.0.1
+qrcode[pil]>=8.0
